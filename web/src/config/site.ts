@@ -11,13 +11,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    tradeboard: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    tradeboard: "0xDf00C18f2Ab78Bb9429C53a72fAE6dD4d2D9f620" as `0x${string}` | "",
+    feeVault: "0x0216e25477C83Bb3134E7e8C761633afe4B0E5eC" as `0x${string}` | "",
     /** The $BOARD token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
   /** Block Tradeboard was deployed at. */
-  deployBlock: 0,
+  deployBlock: 16448150,
 
   /** Montra's pools (Uniswap v4): read for each coin's live price. */
   montra: {

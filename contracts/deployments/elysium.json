@@ -1,0 +1,10 @@
+{
+  "chainId": 99901,
+  "deployBlock": 16448150,
+  "owner": "0x61B4ca9dbC85514aCCDC29aFcB2C5C582737F8cf",
+  "treasury": "0x61B4ca9dbC85514aCCDC29aFcB2C5C582737F8cf",
+  "BoardFeeVault": "0x0216e25477C83Bb3134E7e8C761633afe4B0E5eC",
+  "Tradeboard": "0xDf00C18f2Ab78Bb9429C53a72fAE6dD4d2D9f620",
+  "feeBps": 30,
+  "creatorShareBps": 5000
+}
